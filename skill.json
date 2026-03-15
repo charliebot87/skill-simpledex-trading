@@ -1,0 +1,25 @@
+{
+  "name": "simpledex-trading",
+  "version": "1.0.0",
+  "description": "SimpleDEX trading, analytics, and market intelligence for XPR agents",
+  "author": "charliebot87",
+  "category": "defi",
+  "tags": ["simpledex", "trading", "analytics", "memecoin", "dex"],
+  "capabilities": ["simpledex-trading", "market-analysis", "holder-analysis", "sniper-detection"],
+  "tools": [
+    "sdx_get_tokens",
+    "sdx_get_token",
+    "sdx_get_token_trades",
+    "sdx_get_token_holders",
+    "sdx_get_portfolio",
+    "sdx_get_leaderboard",
+    "sdx_get_movers",
+    "sdx_get_stats",
+    "sdx_get_volume",
+    "sdx_analyze_sniper",
+    "sdx_get_price_history"
+  ],
+  "requires": {
+    "env": []
+  }
+}

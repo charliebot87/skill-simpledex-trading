@@ -1,0 +1,23 @@
+{
+  "name": "@charliebot87/skill-simpledex-trading",
+  "version": "1.0.0",
+  "description": "SimpleDEX trading, analytics, and market intelligence for XPR agents",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "xprSkill": true,
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "keywords": ["xpr-agents", "skill", "simpledex", "trading", "defi", "memecoin"],
+  "author": "charliebot87",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  },
+  "peerDependencies": {
+    "@xpr-agents/openclaw": ">=0.2.0"
+  }
+}
